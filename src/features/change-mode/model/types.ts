@@ -1,5 +1,5 @@
 import type { QuoteLengthCategory } from "@/entities/quote/model/types";
-export type Mode = "words" | "time" | "quote" | "zen";
+export type Mode = "words" | "time" | "quote";
 export type OptionValue = number | QuoteLengthCategory;
 export interface ModeSelectorKeyboardTrainerProps {
   mode: Mode;

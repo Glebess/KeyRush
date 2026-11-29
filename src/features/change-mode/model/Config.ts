@@ -4,7 +4,6 @@ import {
   quoteIcon,
   timeIcon,
   wordsIcon,
-  zenIcon,
 } from "@/shared/assets/svg/Change-modeSvg";
 
 const WORD_OPTION: OptionValue[] = [10, 15, 25, 100];
@@ -15,7 +14,6 @@ export const OPTIONS_BY_MODE: Record<Mode, OptionValue[]> = {
   words: WORD_OPTION,
   time: TIME_OPTION,
   quote: QUOTE_OPTION,
-  zen: [],
 };
 
 export const BUTTON_CONFIG: Record<
@@ -25,7 +23,6 @@ export const BUTTON_CONFIG: Record<
   words: { label: "слова", icon: wordsIcon },
   time: { label: "время", icon: timeIcon },
   quote: { label: "цитаты", icon: quoteIcon },
-  zen: { label: "дзен", icon: zenIcon },
 };
 
 export const OPTION_LABELS: Record<string, string> = {
